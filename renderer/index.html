@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日任务</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 侧边栏遮罩 -->
+    <div id="sidebar-overlay" class="sidebar-overlay hidden"></div>
+
+    <!-- 侧边栏 -->
+    <aside id="sidebar" class="sidebar">
+      <div class="calendar">
+        <div class="calendar-header">
+          <button id="cal-prev" class="cal-nav-btn">◀</button>
+          <span id="cal-title"></span>
+          <button id="cal-next" class="cal-nav-btn">▶</button>
+        </div>
+        <div class="calendar-weekdays">
+          <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+        </div>
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </div>
+      <button id="btn-today-sidebar" class="today-sidebar-btn">回到今天</button>
+    </aside>
+
+    <!-- 主内容区 -->
+    <div class="main-content">
+      <header class="top-bar">
+        <button id="btn-menu" class="menu-btn" title="日历">☰</button>
+        <span id="date-display" class="date-display"></span>
+      </header>
+
+      <div class="input-area">
+        <input type="text" id="task-input" placeholder="输入新任务..." autofocus>
+        <button id="btn-add" class="add-btn">+</button>
+      </div>
+
+      <div class="task-lists">
+        <ul id="active-list" class="task-list"></ul>
+        <ul id="completed-list" class="task-list"></ul>
+      </div>
+
+      <div id="empty-state" class="empty-state">今天还没有事项，添加一个吧</div>
+
+      <footer class="stats">
+        <span id="stats-text">共 0 项，已完成 0 项</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
